@@ -1,51 +1,53 @@
-صفحة تسجيل دخول (Login Page) بتصميم بسيط باستخدام HTML و CSS فقط، بتأثير Glassmorphism مع خلفية صورة، وأيقونات تسجيل دخول عبر السوشيال ميديا (Facebook, Google, Twitter) باستخدام Font Awesome.
+# Login Page UI
+
+A simple login page built with HTML and CSS only, featuring a Glassmorphism effect with a background image, and social media login icons (Facebook, Google, Twitter) using Font Awesome.
 
 ## Features
 
-- تصميم Glassmorphism (خلفية شفافة مع Blur)
-- فورم تسجيل دخول (Username / Password)
-- خاصية "Remember me" و رابط "Forgot password"
-- أزرار تسجيل دخول عبر السوشيال ميديا
-- تصميم بسيط وسهل التعديل
+- Glassmorphism design (transparent background with blur)
+- Login form (Username / Password)
+- "Remember me" checkbox and "Forgot password" link
+- Social media login buttons
+- Simple and easy-to-edit design
 
-## (Built With)
+## Built With
 
 - HTML5
 - CSS3
-- [Font Awesome](https://fontawesome.com/) (للأيقونات)
+- [Font Awesome](https://fontawesome.com/) (for icons)
 
-## (Getting Started)
+## Getting Started
 
-1. اعمل Clone للريبو:
+1. Clone the repo:
    ```bash
    git clone https://github.com/USERNAME/REPO_NAME.git
    ```
-2. افتح ملف `index.html` في المتصفح مباشرة.
+2. Open `index.html` directly in your browser.
 
-> ملاحظة: ملف `style.css` بيستخدم صورة خلفية باسم `background.jpg`، لازم تضيف صورة بنفس الاسم في نفس المجلد، أو تغيّر المسار في السطر ده داخل `style.css`:
+> Note: `style.css` uses a background image named `background.jpg`. You need to add an image with the same name in the same folder, or change the path in this line inside `style.css`:
 >
 > ```css
 > background-image: url("background.jpg");
 > ```
 
-## (Project Structure)
+## Project Structure
 
 ```
 ├── index.html
 ├── style.css
-└── background.jpg   (لازم تضيفها بنفسك)
+└── background.jpg   (you need to add this yourself)
 ```
 
-## (Contributing)
+## Contributing
 
-المساهمات مرحب بيها! لو عندك اقتراح أو تحسين:
+Contributions are welcome! If you have a suggestion or improvement:
 
-1. اعمل Fork للريبو
-2. اعمل Branch جديد (`git checkout -b feature/your-feature`)
-3. اعمل Commit للتعديلات
-4. ادفع الـ Branch (`git push origin feature/your-feature`)
-5. افتح Pull Request
+1. Fork the repo
+2. Create a new branch (`git checkout -b feature/your-feature`)
+3. Commit your changes
+4. Push the branch (`git push origin feature/your-feature`)
+5. Open a Pull Request
 
-## (License)
+## License
 
-المشروع ده متاح تحت رخصة MIT. راجع ملف [LICENSE](LICENSE) لمزيد من التفاصيل.
+This project is available under the MIT License. See the [LICENSE](LICENSE) file for more details.
