@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  </head>
+  <body>
+    <div class="login-container">
+      <h2 class="login-title">Login</h2>
+      <div class="login-form-container">
+        <form class="login-form">
+          <input class="login-form-user" type="text" placeholder="Username" id="username" name="username" required />
+          <div>
+            <input class="login-form-password" type="password" placeholder="Password" id="password" name="password" required />
+          </div>
+          <div class="remember-me">
+            <div class="remember-left">
+              <input type="checkbox" id="remember" name="remember" />
+              <label for="remember">Remember me</label>
+            </div>
+            <a href="#" class="forgot-password">Forgot password?</a>
+          </div>
+          <button class="login-form-button" type="submit">Login</button>
+          <div>
+            <span class="login-with">or login with social accounts</span>
+                <div class="social-icons">
+                <a href="#" class="social-Ficon">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="#" class="social-Gicon">
+                    <i class="fab fa-google"></i>
+                </a>
+                <a href="#" class="social-Ticon">
+                    <i class="fab fa-twitter"></i>
+                </a>
+          </div>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>
